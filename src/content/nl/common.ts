@@ -51,7 +51,7 @@ export const common: Pick<
     prostheses: {
       title: "Tandprothese laten maken in Lokeren | Global Smile",
       description:
-        "Een tandprothese laten maken in Lokeren? Global Smile vervaardigt volledige en gedeeltelijke uitneembare protheses in het eigen labo.",
+        "Een tandprothese laten maken in Lokeren: Global Smile vervaardigt volledige en gedeeltelijke uitneembare protheses in het eigen labo, in opdracht van de tandarts.",
       nav: "Uitneembare protheses",
     },
     facings: {
@@ -63,7 +63,7 @@ export const common: Pick<
     guards: {
       title: "Mondbeschermer op maat en opbeetplaat | Global Smile",
       description:
-        "Een mondbeschermer op maat of een opbeetplaat? Het labo van Global Smile in Lokeren maakt sportmondbeschermers en splints in opdracht van de tandarts.",
+        "Mondbeschermer op maat of opbeetplaat: het labo van Global Smile in Lokeren maakt sportmondbeschermers en splints in opdracht van de tandarts.",
       nav: "Mondbeschermers en splints",
     },
     process: {
@@ -139,9 +139,9 @@ export const common: Pick<
   nav: { services: "Diensten", home: "Home" },
   cta: { label: "Contacteer ons", short: "Contact" },
   hero: {
-    title: "Tandtechnisch labo in Lokeren.",
+    title: "Tandtechnisch labo in Lokeren",
     support: [
-      "Welkom in het nieuwe digitale tijdperk, waar high-technology en pure ambacht elkaar verenigen.",
+      "Kroon- en brugwerk, protheses, facings en splints voor tandartspraktijken, digitaal ontworpen en met de hand afgewerkt.",
       "Global Smile, al meer dan 20 jaar.",
     ],
     scroll: "Scroll",
@@ -154,7 +154,7 @@ export const common: Pick<
       "Elke kroon begint met een digitale scan of een afdruk van de tandarts.",
       "Op het scherm ontwerpen we de kroon, tot op een fractie van een millimeter.",
       "De vorm wordt uit een blok keramiek gefreesd.",
-      "Daarna werken we de kroon met de hand af: kleur, glans en detail.",
+      "Daarna werken we de kroon met de hand af, tot kleur en glans kloppen.",
       "Tot slot passen we de kroon op het model, klaar voor de praktijk.",
     ],
     imageAlt: [
@@ -166,7 +166,7 @@ export const common: Pick<
     ],
   },
   strip: {
-    title: "Vragen? Stel ze gerust.",
+    title: "Stel uw vraag aan het labo",
     text: "Bel of mail ons voor een vraag, een opdracht of een afspraak. Wij werken uitsluitend op afspraak, van maandag tot vrijdag van 9 tot 18 uur.",
   },
   related: { title: "Ook in ons labo" },
@@ -175,5 +175,5 @@ export const common: Pick<
     rights: "© 2026 Global Smile",
     vatLabel: "BTW",
   },
-  notFound: { title: "Deze pagina bestaat niet.", home: "Naar de startpagina" },
+  notFound: { title: "Deze pagina bestaat niet", home: "Naar de startpagina" },
 };

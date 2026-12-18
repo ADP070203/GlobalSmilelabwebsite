@@ -4,12 +4,12 @@ import type { Dictionary } from "../types";
 export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> = {
   productsPage: {
     hero: {
-      title: "Dental Putty, Light Body and blue®m.",
-      lead: "Our own impression material for the dental practice, and blue®m oral care. You order simply by email from Global Smile in Lokeren.",
+      title: "Dental Putty, Light Body and blue®m",
+      lead: "Global Smile sells its own impression material for the dental practice, and blue®m oral care. You order by email from the lab in Lokeren.",
     },
     rows: [
       {
-        title: "The two-phase impression technique, in short",
+        title: "The two-phase impression technique",
         text: [
           "In a two-phase impression two materials work together. The firm putty fills the impression tray and gives the impression its shape. The thin-flowing light body then flows around the preparation and into the finest details.",
           "Dental Putty and Light Body from Global Smile are matched to each other and intended for impressions for [crown and bridge work](crowns), [dentures](prostheses) and [splints and sports mouthguards](guards).",
@@ -19,13 +19,13 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
         title: "Ordering and shipping",
         text: [
           "You can order through [info@globalsmile.be](mail). State the product, the quantity and your delivery address. Shipping costs €11.94 and is free from €150.",
-          "Would you like to order blue®m, or do you have a question about a product? Email us, or pass on your order at your appointment. All [contact details](contact) are on one page.",
+          "You also order blue®m by email, or you pass on your order at your appointment. For a question about a product, all [contact details](contact) are on one page.",
         ],
       },
     ],
   },
   products: {
-    title: "Our own products.",
+    title: "Our own products",
     applicationsTitle: "Applications",
     advantagesTitle: "Advantages",
     items: [
@@ -33,8 +33,8 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
         key: "putty",
         name: "Dental Putty",
         text: [
-          "Our Putty is a high-quality impression material, developed specially for dentists who aim for accurate results across a range of treatments.",
-          "Thanks to its optimal consistency the material is easy to handle, and ideal in combination with Light Body for a two-phase impression technique.",
+          "Our Putty is an impression material for dentists, intended for accurate impressions across a range of treatments.",
+          "Its consistency makes the material easy to handle. You combine it with Light Body for a two-phase impression technique.",
         ],
         applications: [
           "Crown and bridge work",
@@ -57,7 +57,7 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
         key: "lightbody",
         name: "Light Body",
         text: [
-          "Light Body is a smooth-flowing impression material that matches our Putty perfectly. Thanks to its excellent flow, even the smallest details are captured sharply, which gives an exceptional fit in impressions.",
+          "Light Body is a smooth-flowing impression material that is matched to our Putty. It flows around the preparation and captures even the smallest details, which benefits the fit of the finished work.",
         ],
         applications: [
           "Crown and bridge work",
@@ -80,9 +80,9 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
     shipping: "Shipping: €11.94. Free from €150.",
   },
   bluem: {
-    title: "blue®m at Global Smile.",
+    title: "blue®m at Global Smile",
     intro:
-      "Besides our dental technical work, we also help you with proper oral care. The blue®m products are intended for anyone dealing with:",
+      "Besides its dental technical work, Global Smile supplies blue®m oral care. The products are intended for anyone dealing with:",
     problems: [
       "Bleeding gums",
       "Receding gums",
@@ -93,7 +93,7 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
     ],
     orderTitle: "How to order",
     orderIntro:
-      "Would you like to order blue®m products? You can place your order in several ways.",
+      "You can place your blue®m order in three ways.",
     orderWays: [
       {
         title: "By email",
@@ -109,7 +109,7 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
       },
     ],
     orderClosing:
-      "Do you have questions about the products? Our team is happy to help!",
+      "For questions about the products, call or email us.",
     orderCta: "Order by email",
     orderSubject: "Order blue®m",
     listTitle: "Price list",

@@ -5,26 +5,26 @@ import type { Dictionary } from "../types";
 export const jobs: Pick<Dictionary, "jobsPage" | "jobs"> = {
   jobsPage: {
     hero: {
-      title: "Vacatures: tandarts en mondhygiëniste voor woonzorgcentra.",
+      title: "Vacatures: tandarts en mondhygiëniste voor woonzorgcentra",
       lead: "Global Smile zoekt een tandarts en een mondhygiëniste voor ambulante tandzorg in woonzorg\u00ADcentra in de regio Oost-Vlaanderen.",
     },
     rows: [
       {
         title: "Wat is ambulante tandzorg?",
         text: [
-          "Bij ambulante tandzorg komt de zorg naar de bewoner in plaats van omgekeerd. Voor veel bewoners van een woonzorgcentrum is een bezoek aan een tandartspraktijk een zware verplaatsing. Tandzorg ter plaatse maakt een controle, een behandeling of de zorg voor een prothese voor hen haalbaar.",
+          "Bij ambulante tandzorg komt de tandarts naar de bewoner. Voor veel bewoners van een woonzorgcentrum is een bezoek aan een tandartspraktijk een zware verplaatsing. Tandzorg ter plaatse maakt een controle, een behandeling of de zorg voor een prothese voor hen haalbaar.",
         ],
       },
       {
         title: "Reageren",
         text: [
-          "Spreekt een van beide functies u aan? Mail naar [info@globalsmile.be](mail) of bel [+32 52 55 03 02](tel). We vertellen u graag meer en brengen u in contact met een collega die al in de woonzorgcentra werkt.",
+          "Mail naar [info@globalsmile.be](mail) of bel [+32 52 55 03 02](tel), en vermeld voor welke van de twee functies je reageert. Het labo is bereikbaar van maandag tot vrijdag, van 9 tot 18 uur.",
         ],
       },
     ],
   },
   jobs: {
-    title: "Twee openstaande functies.",
+    title: "Twee openstaande functies",
     benefitsTitle: "Enkele van de vele voordelen",
     items: [
       {
@@ -32,7 +32,7 @@ export const jobs: Pick<Dictionary, "jobsPage" | "jobs"> = {
         role: "Tandarts",
         title: "Ambulante tandzorg in woonzorg­centra, regio Oost-Vlaanderen",
         intro:
-          "Momenteel zijn we op zoek naar een tandarts die op ambulante wijze de tandzorg van de bewoners in woonzorg­centra onder handen wilt nemen. We bieden een unieke kans waarbij je wordt ontlast van administratieve taken en assistentie hebt, zodat je je volledig kunt focussen op het verlenen van hoogwaardige zorg.",
+          "Momenteel zijn we op zoek naar een tandarts die op ambulante wijze de tandzorg van de bewoners in woonzorg­centra onder handen wil nemen. Je wordt ontlast van administratieve taken en krijgt assistentie, zodat je je volledig op de zorg voor de bewoners kunt richten.",
         benefits: [
           "Flexibele werkdagen naar keuze",
           "Vlotte daguren, de werkzaamheden voltooid tegen 17:00",
@@ -49,7 +49,7 @@ export const jobs: Pick<Dictionary, "jobsPage" | "jobs"> = {
         role: "Mondhygiëniste",
         title: "Ambulante mondhygiëniste in woonzorg­centra, regio Oost-Vlaanderen",
         intro:
-          "Momenteel zijn we op zoek naar een mondhygiëniste die op ambulante wijze de tandzorg van de bewoners mee wilt ondersteunen.",
+          "Momenteel zijn we op zoek naar een mondhygiëniste die op ambulante wijze de tandzorg van de bewoners mee wil ondersteunen.",
         benefits: [
           "Flexibele werkdagen naar keuze",
           "Vlotte daguren, de werkzaamheden voltooid tegen 17:00",
@@ -65,8 +65,8 @@ export const jobs: Pick<Dictionary, "jobsPage" | "jobs"> = {
     // they are shown once. "zijn/haarwil delen" (a typo in the source) is
     // corrected using the meaning of the English version.
     shared: [
-      "Indien je graag eens persoonlijk zou spreken met een tandarts die reeds ter plekke werkt en zijn of haar ervaringen wil delen, twijfel niet om ons te contacteren. We regelen graag een ontmoeting zodat je uit eerste hand kunt horen hoe deze unieke kans uw professionele leven kan verrijken.",
-      "Indien deze mogelijkheid je aanspreekt, interesse opwekt of je graag meer informatie wenst, neem gerust contact op. We zijn ook geïnteresseerd in aanbevelingen van collega-tandartsen die mogelijks interesse hebben.",
+      "Wil je eerst spreken met een tandarts die al ter plekke werkt en zijn of haar ervaringen wil delen, laat het ons dan weten. We regelen graag een ontmoeting, zodat je uit eerste hand hoort hoe het werk in de woonzorgcentra verloopt.",
+      "Spreekt een van beide functies je aan of wil je meer informatie, neem dan contact op. Ken je een collega-tandarts voor wie dit iets kan zijn, dan horen we dat ook graag.",
     ],
   },
 };

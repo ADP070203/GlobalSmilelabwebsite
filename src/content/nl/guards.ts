@@ -8,7 +8,7 @@ export const guards: Pick<Dictionary, "guards"> = {
   guards: {
     serviceType: "Mondbeschermers en splints",
     hero: {
-      title: "Mond\u00ADbeschermers en splints op maat.",
+      title: "Mond\u00ADbeschermers en splints op maat",
       lead: "Een mondbeschermer op maat voor de sporter, een opbeetplaat voor wie knarst of klemt: het labo van Global Smile maakt beide in opdracht van de tandarts, op een model van het gebit.",
     },
     rows: [
@@ -23,7 +23,7 @@ export const guards: Pick<Dictionary, "guards"> = {
         title: "Waarom een mondbeschermer op maat?",
         text: [
           "Een beschermer uit de sportwinkel wordt thuis in warm water gevormd. Een mondbeschermer op maat wordt in het labo gemaakt op een model van het eigen gebit. Hij sluit daardoor nauw aan, blijft op zijn plaats zonder dat de sporter de tanden op elkaar moet klemmen, en laat ademen en praten beter toe.",
-          "Voor een opbeetplaat is maatwerk geen keuze maar een voorwaarde: de plaat moet precies in de beet van de patiënt passen.",
+          "Een opbeetplaat wordt altijd op maat gemaakt, want de plaat moet precies in de beet van de patiënt passen.",
         ],
       },
     ],
@@ -64,7 +64,7 @@ export const guards: Pick<Dictionary, "guards"> = {
         ],
       },
       {
-        title: "Onderhoud, kort",
+        title: "Onderhoud",
         text: [
           "Spoel een beschermer of opbeetplaat na het dragen af met koud water, bewaar hem droog in een doosje met verluchting en breng hem mee naar de controle bij de tandarts. Bij jonge sporters verandert het gebit: laat de pasvorm dan geregeld nakijken.",
         ],

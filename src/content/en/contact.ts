@@ -7,13 +7,13 @@ export const contact: Pick<Dictionary, "contact" | "contactPage"> = {
       {
         title: "For dentists",
         text: [
-          "Would you like to discuss a case or get to know our lab? Call or email us. How we work together is set out under [how we work](process). An overview of what we make is on the page about [the lab](lab).",
+          "Call or email us to discuss a case or to get to know the lab. How we work together is set out under [how we work](process). An overview of what we make is on the page about [the lab](lab).",
         ],
       },
       {
         title: "For patients",
         text: [
-          "Do you have a question about a [denture](prostheses), about [veneers](facings) or about blue®m oral care? Feel free to get in touch. We work by appointment only.",
+          "You can come to us with a question about a [denture](prostheses), about [veneers](facings) or about blue®m oral care. The dental laboratory work itself goes through your dentist.",
         ],
       },
       {
@@ -25,9 +25,9 @@ export const contact: Pick<Dictionary, "contact" | "contactPage"> = {
     ],
   },
   contact: {
-    title: "Questions? Feel free to ask.",
+    title: "Contact Global Smile in Lokeren",
     support:
-      "Are you interested in one of our methods or products, or would you like to make an appointment?",
+      "Call or email about a case, a question about our products or an appointment.",
     address: "Address",
     maps: "Open in maps",
     facebook: "Global Smile on Facebook",

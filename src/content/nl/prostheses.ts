@@ -7,8 +7,8 @@ export const prostheses: Pick<Dictionary, "prostheses"> = {
   prostheses: {
     serviceType: "Uitneembare protheses",
     hero: {
-      title: "Uitneembare protheses: een tandprothese laten maken in Lokeren.",
-      lead: "Global Smile vervaardigt uitneembare protheses in het eigen labo in Lokeren. Dat doen we met een combinatie van handwerk en de nieuwste technologieën.",
+      title: "Uitneembare protheses: een tandprothese laten maken in Lokeren",
+      lead: "Global Smile vervaardigt volledige en gedeeltelijke protheses in het eigen labo, met een combinatie van handwerk en digitale techniek. Wij werken in opdracht van de tandarts, die de afdrukken neemt en de prothese plaatst.",
     },
     rows: [
       {
@@ -45,19 +45,19 @@ export const prostheses: Pick<Dictionary, "prostheses"> = {
           },
         ],
         after: [
-          "Nauwkeurige afdrukken maken het verschil. Onze eigen [Dental Putty en Light Body](products) zijn onder meer bedoeld voor afdrukken voor protheses. De algemene afspraken tussen praktijk en labo staan bij onze [werkwijze](process).",
+          "Een prothese kan maar zo goed passen als de afdruk waarop ze gemaakt is. Onze eigen [Dental Putty en Light Body](products) zijn onder meer bedoeld voor afdrukken voor protheses. De algemene afspraken tussen praktijk en labo staan bij onze [werkwijze](process).",
         ],
       },
       {
         title: "Herstellen of aanpassen",
         text: [
-          "Een prothese wordt dagelijks gebruikt en de kaak verandert met de jaren. Een breuk, een tand die loskomt of een prothese die losser gaat zitten: het komt voor. Bel of mail ons en we zeggen u wat wij kunnen doen.",
+          "Een prothese wordt dagelijks gebruikt en de kaak verandert met de jaren. Daardoor kan een prothese breken, kan een tand loskomen of gaat ze losser zitten. Bel of mail ons en we zeggen u wat wij kunnen doen.",
         ],
       },
       {
         title: "Voor patiënten: een tandprothese laten maken",
         text: [
-          "Wilt u in de buurt van Lokeren een tandprothese laten maken? Een prothese wordt altijd op maat gemaakt, op basis van afdrukken van uw mond, en het maken ervan gebeurt in een tandtechnisch labo zoals het onze.",
+          "Wie in de buurt van Lokeren een tandprothese wil laten maken, begint bij de tandarts. Die neemt afdrukken van uw mond, en op die afdrukken wordt de prothese gemaakt in een tandtechnisch labo zoals het onze.",
           "Een nieuwe prothese vraagt wat gewenning bij het spreken en het eten. Reinig ze elke dag en laat de pasvorm regelmatig nakijken, want uw kaak blijft veranderen.",
           "Global Smile werkt uitsluitend op afspraak. [Neem contact op](contact) of bespreek het met uw tandarts, dan bekijken we samen de volgende stap.",
         ],

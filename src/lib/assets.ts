@@ -89,6 +89,25 @@ export const ASSETS = {
     height: 718,
     ready: true,
   },
+  /* ---- Service cards on the home page ----------------------------------
+   * The crown is the last still of the crown story. The denture and the
+   * mouthguard are 3D illustrations from tools/render/cards.mjs, NOT
+   * photographs of the lab's work: replace them when the lab supplies
+   * real photos; they are kept as a fallback. All three have a transparent
+   * background.
+   *
+   * The two photographs below are what the home cards show (owner's choice,
+   * 2026-12-18). They come from Wikimedia Commons, edges faded to black:
+   * Denture: "의치" (denture) by DTJeon, CC BY-SA 4.0 (credit is required
+   * and shown under the cards),
+   * https://commons.wikimedia.org/wiki/File:%EC%9D%98%EC%B9%98.jpg
+   * Splint: "Knirscherschiene" by Mik81, public domain,
+   * https://commons.wikimedia.org/wiki/File:Knirscherschiene.jpg */
+  cardDenturePhoto: { src: "/images/cards/denture-photo.webp", width: 1200, height: 800, ready: true },
+  cardSplintPhoto: { src: "/images/cards/splint-photo.webp", width: 999, height: 666, ready: true },
+  cardCrown: { src: "/images/crown-fit.webp", width: 960, height: 1200, ready: true },
+  cardDenture: { src: "/images/cards/denture.webp", width: 671, height: 364, ready: true },
+  cardMouthguard: { src: "/images/cards/mouthguard.webp", width: 692, height: 350, ready: true },
 } satisfies Record<string, Asset>;
 
 export const LOGO = { src: "/logo.svg", width: 128, height: 128 } as const;

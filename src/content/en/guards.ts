@@ -5,7 +5,7 @@ export const guards: Pick<Dictionary, "guards"> = {
   guards: {
     serviceType: "Mouthguards and splints",
     hero: {
-      title: "Custom mouthguards and splints.",
+      title: "Custom mouthguards and splints",
       lead: "A custom mouthguard for the athlete, an occlusal splint for someone who grinds or clenches: the Global Smile lab makes both to the dentist's order, on a model of the teeth.",
     },
     rows: [
@@ -20,7 +20,7 @@ export const guards: Pick<Dictionary, "guards"> = {
         title: "Why a custom mouthguard?",
         text: [
           "A guard from a sports shop is shaped at home in warm water. A custom mouthguard is made in the lab on a model of the wearer's own teeth. It therefore fits closely, stays in place without the athlete having to clench, and makes breathing and talking easier.",
-          "For an occlusal splint, custom work is not a choice but a requirement: the plate has to fit the patient's bite exactly.",
+          "An occlusal splint is always made to measure, because the plate has to fit the patient's bite exactly.",
         ],
       },
     ],
@@ -61,7 +61,7 @@ export const guards: Pick<Dictionary, "guards"> = {
         ],
       },
       {
-        title: "Care, in short",
+        title: "Care",
         text: [
           "Rinse a guard or splint with cold water after wearing it, keep it dry in a ventilated case and bring it along to the check-up at the dentist. In young athletes the teeth change: have the fit checked regularly.",
         ],

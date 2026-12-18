@@ -143,8 +143,6 @@
   --breakpoint-xl: 80rem;
   --breakpoint-2xl: initial;
 
-  /* Grow from 1200/1440 px at laptop widths to 1600/1800 px on wide desktops.
-     Keep a ceiling so paragraphs and stage artwork do not stretch indefinitely. */
   --container-content: clamp(75rem, calc(40vw + 39rem), 100rem);
   --container-stage: clamp(90rem, calc(40vw + 54rem), 112.5rem);
   --container-heading: 43.125rem;
@@ -290,6 +288,20 @@
   :focus-visible {
     outline: 2px solid var(--color-deep);
     outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-apricot);
+    color: var(--color-deep);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
   }
 
   a {
@@ -946,16 +958,15 @@ html.lenis body {
     );
   }
 
-  /* Studio backdrop (DESIGN.md section 5): the one permitted gradient. The
-     pool is centred on the implant, so it moves with the object region. */
+  /* Studio backdrop: no pool of light behind the object. One quiet tone
+     step from the top, ending on the plain deep surface so the stage meets
+     the hero and the story panels without a seam. */
   .studio {
     background-color: var(--color-deep);
-    background-image: radial-gradient(
-      ellipse 70% 60% at var(--pool-x, 50%) var(--pool-y, 44%),
-      var(--color-glow) 0%,
-      var(--color-raised) 30%,
-      var(--color-deep) 62%,
-      var(--color-abyss) 100%
+    background-image: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--color-raised) 45%, var(--color-deep)) 0%,
+      var(--color-deep) 70%
     );
   }
   .stage-backdrop {
@@ -1461,6 +1472,18 @@ html.lenis body {
     object-position: right center;
     mix-blend-mode: screen;
   }
+  .cards-credit {
+    margin-top: 0.75rem;
+  }
+  /* Cut-out renders (crown, denture, mouthguard): transparent background,
+     held in the right part of the card with room around them. */
+  .card-dark .card-image-object {
+    inset: 0 0 0 auto;
+    width: 46%;
+    padding: 1.25rem 1.25rem 1.25rem 0;
+    object-fit: contain;
+    object-position: right center;
+  }
   @media (min-width: 48rem) {
     .cards {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1651,7 +1674,71 @@ html.lenis body {
   }
   .check-list svg {
     margin-top: 0.3em;
+    color: var(--color-apricot-pressed);
+  }
+
+  /* Icons: plain line icons in the logo blue, no tile behind them */
+  .icon-tile {
+    display: grid;
+    flex: none;
+    color: var(--color-apricot-pressed);
+  }
+  .on-dark .icon-tile {
+    color: var(--color-apricot);
+  }
+  .card > .icon-tile {
+    margin-bottom: 1rem;
+  }
+  .icon-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .icon-tile svg {
+    width: 1.75rem;
+    height: 1.75rem;
+  }
+  .icon-heading .icon-tile svg,
+  .fact .icon-tile svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  .icon-line {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .icon-line > svg,
+  .contact-phone > svg {
+    flex: none;
+    color: var(--color-apricot);
+  }
+  /* Home: four facts about the lab in a row */
+  .facts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--color-line-light);
+  }
+  .fact {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
     color: var(--color-slate);
+    max-width: none;
+  }
+  @media (min-width: 40rem) {
+    .facts {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+  }
+  @media (min-width: 64rem) {
+    .facts {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
   }
   @media (min-width: 48rem) {
     .panel {
@@ -2345,7 +2432,6 @@ html.lenis body {
     border-radius: var(--radius-control);
     border: 1px solid var(--color-line-light);
     background: var(--color-porcelain);
-    box-shadow: 0 12px 32px rgb(16 42 59 / 0.12);
   }
   .nav-inline .nav-sub[hidden] {
     display: none;
@@ -2481,6 +2567,28 @@ html.lenis body {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
   }
+  /* A picture under the row's heading: beside the text on wide screens,
+     between heading and text on narrow ones. */
+  .row-figure {
+    margin-top: 1.5rem;
+  }
+  .row-figure .photo-frame {
+    aspect-ratio: 3 / 2;
+  }
+  .row-figure img {
+    object-fit: cover;
+    transition: transform 600ms var(--ease-settle);
+  }
+  .row-figure:hover img {
+    transform: scale(1.03);
+  }
+  .row-figure figcaption {
+    margin-top: 0.5rem;
+  }
+  .row-figure figcaption a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
   .row + .row {
     padding-top: var(--block-gap);
     border-top: 1px solid var(--color-line-light);
@@ -2511,7 +2619,7 @@ html.lenis body {
       grid-template-columns: repeat(12, minmax(0, 1fr));
       column-gap: var(--grid-gutter);
     }
-    .row > .t-h2 {
+    .row-head {
       grid-column: 1 / span 4;
     }
     .row-body {
@@ -2519,30 +2627,53 @@ html.lenis body {
     }
   }
 
-  /* Steps: a numbered sequence, one panel per step */
+  /* Steps: a numbered sequence, one white card per step. The number sits in
+     a ring. Ring n starts filled as far as step n - 1 and fills one share
+     further while its card scrolls into view (--q, 0 to 1, written by
+     StepsScroller): 1 goes from empty to a fifth, 2 from a fifth to two
+     fifths, and the last step closes the circle. Without the script, or
+     with reduced motion, --q is absent and each ring shows its final fill. */
   .steps {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
-    counter-reset: step;
   }
   .step {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
-    counter-increment: step;
   }
-  .step::before {
-    content: counter(step);
+  .step-ring {
+    position: relative;
     display: grid;
     place-items: center;
-    width: 2rem;
-    height: 2rem;
-    border-radius: var(--radius-pill);
-    border: 1px solid var(--color-control-light);
-    font-size: var(--text-small);
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: var(--text-body);
     font-weight: 500;
     line-height: 1;
+    color: var(--color-deep);
+  }
+  .step-ring svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg); /* start at twelve o'clock */
+    overflow: visible;
+  }
+  .step-ring circle {
+    fill: none;
+    stroke-width: 4;
+  }
+  .step-ring-track {
+    stroke: var(--color-line-light);
+  }
+  .step-ring-arc {
+    stroke: var(--color-apricot-pressed);
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: calc(1 - (var(--i, 0) + var(--q, 1)) / var(--n, 1));
   }
   .step .t-h3 {
     max-width: none;
@@ -2588,27 +2719,93 @@ html.lenis body {
     }
   }
 
-  /* Frequently asked questions */
-  .faq {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1rem;
-  }
-  .faq-item > * + * {
-    margin-top: 0.75rem;
-  }
-  .faq-item .t-h3 {
+  /* Frequently asked questions: one white list of dropdowns. The question
+     row is the control (the whole row is clickable); the chevron turns when
+     the answer is open. */
+  /* The questions sit in the middle of the page, with their title centred
+     above them. */
+  [data-section="faq"] .section-head {
     max-width: none;
+    text-align: center;
+  }
+  [data-section="faq"] .section-head > * {
+    margin-inline: auto;
+  }
+  .faq {
+    margin-inline: auto;
+    max-width: 56rem;
+    border-radius: var(--radius-card);
+    border: 1px solid var(--color-line-light);
+    background: var(--color-porcelain);
+    overflow: hidden;
+  }
+  .faq-item + .faq-item {
+    border-top: 1px solid var(--color-line-light);
+  }
+  .faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    min-height: var(--size-tap);
+    padding: 1.25rem 1.5rem;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 200ms var(--ease-settle);
+  }
+  .faq summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq summary:hover {
+    background: var(--color-enamel);
+  }
+  .faq summary:focus-visible {
+    outline: 2px solid var(--color-deep);
+    outline-offset: -2px;
+  }
+  .faq summary .t-h3 {
+    max-width: none;
+    font-size: var(--text-lead);
+    line-height: 1.35;
+  }
+  .faq summary svg {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    color: var(--color-apricot-pressed);
+    transition: transform 240ms var(--ease-settle);
+  }
+  .faq details[open] summary svg {
+    transform: rotate(180deg);
+  }
+  .faq details > p {
+    max-width: 44rem;
+    padding: 0 1.5rem 1.5rem;
   }
   @media (min-width: 48rem) {
-    .faq-item {
-      padding: 2rem;
+    .faq summary {
+      padding: 1.5rem 2rem;
+    }
+    .faq details > p {
+      padding: 0 2rem 1.75rem;
     }
   }
-  @media (min-width: 64rem) {
-    .faq {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.5rem;
+  /* The answer slides open where the browser can animate to its height. */
+  @supports (interpolate-size: allow-keywords) {
+    @media (prefers-reduced-motion: no-preference) {
+      .faq {
+        interpolate-size: allow-keywords;
+      }
+      .faq details::details-content {
+        block-size: 0;
+        overflow: hidden;
+        transition:
+          block-size 320ms var(--ease-settle),
+          content-visibility 320ms allow-discrete;
+      }
+      .faq details[open]::details-content {
+        block-size: auto;
+      }
     }
   }
 
@@ -2677,6 +2874,30 @@ html.lenis body {
     .cards-4 .card,
     .cards-4 .card-dark {
       min-height: 15rem;
+    }
+  }
+  /* Four picture cards: text keeps to the left 52 percent, the picture to
+     the right 44, so they never overlap. One column until two fit. */
+  .cards-4 .card-dark > :not(.card-image),
+  .cards-4 .card-dark > .card-name {
+    max-width: 52%;
+  }
+  .cards-4 .card-dark .card-image {
+    width: 44%;
+  }
+  /* Long Dutch words break at a syllable with a hyphen, not mid-word. */
+  .cards-4 .card-dark .card-name,
+  .cards-4 .card-dark .card-text {
+    hyphens: auto;
+    hyphenate-limit-chars: 14 5 5; /* only the very long compounds */
+  }
+  @media (min-width: 48rem) and (max-width: 63.99rem) {
+    .cards.cards-4 {
+      grid-template-columns: minmax(0, 1fr);
+      grid-auto-rows: auto;
+    }
+    .cards-4 .card-name {
+      min-height: 0;
     }
   }
 
@@ -2888,7 +3109,7 @@ html.lenis body {
   }
   .page-hero-compact .t-body {
     margin-top: 0.5rem;
-    max-width: 44rem;
+    max-width: min(70ch, 44rem);
   }
   .section.shop-section {
     padding-top: 1.5rem;

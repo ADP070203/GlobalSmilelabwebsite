@@ -1,0 +1,187 @@
+/* Loaded after globals.css and outside any @layer, so these rules win over
+   the layered rules there. Tokens (var(--color-*), var(--text-*), ...) come
+   from the @theme block in src/app/globals.css. */
+
+/* --------------------------------------------------------------------------
+   Page head (PageHero.tsx)
+   Breadcrumb, h1 and lead on the page colour instead of a tinted band. The
+   lead stands beside the title on wide screens; a hairline closes the block.
+   Scoped to .page-head, so the product page's own .page-hero is untouched.
+   -------------------------------------------------------------------------- */
+.page-head {
+  background: var(--color-enamel);
+  padding-top: calc(var(--header-total) + 1rem);
+  padding-bottom: 0;
+}
+.page-head .breadcrumb {
+  margin-bottom: 0.75rem;
+}
+.page-head-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-line-light);
+}
+.page-head-main > h1 {
+  text-wrap: balance;
+}
+.page-head-aside > * {
+  text-wrap: pretty;
+}
+.page-head-aside > :first-child {
+  margin-top: 0;
+}
+.page-head .page-hero-note {
+  margin-top: 1rem;
+}
+.page-head.page-hero-compact .breadcrumb {
+  margin-bottom: 0.25rem;
+}
+.page-hero-compact .page-head-main {
+  gap: 0.5rem;
+  padding-bottom: 1.25rem;
+}
+/* The band is gone, so the first section no longer needs a full section's
+   distance from the title. The shop keeps its own tight start. */
+.page-head + .section.bg-enamel:not(.shop-section) {
+  padding-top: var(--block-gap);
+}
+@media (min-width: 48rem) {
+  .page-head {
+    padding-top: calc(var(--header-total) + 2rem);
+  }
+  .page-head .breadcrumb {
+    margin-bottom: 1rem;
+  }
+  .page-head-main {
+    gap: 1.5rem;
+    padding-bottom: 3rem;
+  }
+  .page-head.page-hero-compact {
+    padding-top: calc(var(--header-total) + 1rem);
+  }
+  .page-head.page-hero-compact .breadcrumb {
+    margin-bottom: 0.25rem;
+  }
+  .page-hero-compact .page-head-main {
+    gap: 0.5rem;
+    padding-bottom: 1.5rem;
+  }
+}
+@media (min-width: 64rem) {
+  .page-head-main {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gutter);
+    row-gap: 0;
+    align-items: start;
+  }
+  .page-head-main > h1 {
+    grid-column: 1 / span 7;
+  }
+  .page-head-aside {
+    grid-column: 8 / -1;
+    /* Brings the lead's first line level with the title's first line. */
+    padding-top: 0.75rem;
+  }
+  .page-hero-compact .page-head-aside {
+    padding-top: 0.375rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Rows (Rows.tsx): three layouts instead of one
+   row-lead     first row of a band, no picture: heading on top, one measure
+   row-feature  row with a picture: picture large on one side, text on the other
+   row-split    the rest: heading left, text right, hairline above
+   -------------------------------------------------------------------------- */
+.rows .t-h2 {
+  text-wrap: balance;
+}
+.rows .row-body :is(p, li, .t-body) {
+  text-wrap: pretty;
+}
+.rows .row-body > p {
+  max-width: min(65ch, var(--container-measure));
+}
+
+/* Hairlines only between plain text rows; a picture row stands free. */
+.row + .row-feature,
+.row-feature + .row {
+  border-top: 0;
+  padding-top: calc(var(--block-gap) * 0.5);
+}
+
+/* Lead row */
+.row-lead .row-body {
+  max-width: 38rem;
+}
+.row-lead .row-body > p {
+  max-width: 65ch;
+}
+.row-lead .row-body > p:first-child {
+  font-size: var(--text-lead);
+  line-height: var(--text-lead--line-height);
+}
+
+/* Picture row. Narrow screens: heading, picture, text. */
+.row-feature .row-figure {
+  width: 100%;
+  max-width: 36rem;
+  margin: 0.5rem 0;
+}
+.row-figure img,
+.row-figure:hover img {
+  transform: none;
+  transition: none;
+}
+.row-figure figcaption {
+  margin-top: 0.75rem;
+  max-width: 32rem;
+}
+.row-figure figcaption > * + * {
+  margin-left: 0.5rem;
+}
+
+@media (min-width: 64rem) {
+  /* A heading placed straight in a row (privacy: company details). */
+  .row > h2 {
+    grid-column: 1 / span 4;
+  }
+
+  .row-lead .row-head {
+    grid-column: 1 / span 9;
+  }
+  .row-lead .row-body {
+    grid-column: 1 / span 8;
+    margin-top: 0.5rem;
+  }
+
+  .row-feature {
+    grid-template-rows: auto 1fr;
+    row-gap: 1.5rem;
+    align-items: start;
+  }
+  .row-feature .row-head {
+    grid-column: 1 / span 5;
+    grid-row: 1;
+  }
+  .row-feature .row-body {
+    grid-column: 1 / span 5;
+    grid-row: 2;
+  }
+  .row-feature .row-figure {
+    grid-column: 7 / span 6;
+    grid-row: 1 / span 2;
+    justify-self: end;
+    margin: 0;
+  }
+  .row-feature-start .row-head,
+  .row-feature-start .row-body {
+    grid-column: 8 / span 5;
+  }
+  .row-feature-start .row-figure {
+    grid-column: 1 / span 6;
+    justify-self: start;
+  }
+}

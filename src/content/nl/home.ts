@@ -4,48 +4,37 @@ import type { Dictionary } from "../types";
 export const home: Pick<Dictionary, "home" | "reviews"> = {
   home: {
     services: {
-      title: "Een tandtechnisch labo voor uw praktijk.",
-      lead: "Global Smile is een tandtechnisch labo in Lokeren. Wij maken kroon- en brugwerk, uitneembare protheses, facings, mondbeschermers en splints voor tandartspraktijken, en dat al meer dan 20 jaar.",
+      title: "Een tandtechnisch labo voor uw praktijk",
+      lead: "Global Smile is een tandtechnisch labo in Lokeren. Wij maken kroon- en brugwerk, uitneembare protheses, facings, mondbeschermers en splints, in opdracht van tandartspraktijken. Elk soort werk heeft hieronder zijn eigen pagina.",
     },
     about: {
-      title: "Digitale techniek en handwerk onder één dak.",
+      title: "Digitale techniek en handwerk onder één dak",
       text: [
-        "In ons labo staan innovatie, kwaliteit, flexibiliteit en esthetiek centraal. Een werkstuk begint bij ons met een digitale scan of een afdruk, en eindigt op de werkbank, waar het met de hand wordt afgewerkt.",
-        "U kiest per opdracht tussen twee lijnen. De RegularLine biedt betaalbare tandtechnieken met zeer goede materialen. Met de CustomFitLine gaan we een stap verder, met de beste producten en persoonlijk maatwerk. Daarnaast levert het labo eigen afdrukmateriaal en de mondverzorging van blue®m: u vindt beide bij onze [producten](products).",
+        "Een werkstuk begint bij ons met een digitale scan of een afdruk uit uw praktijk, en eindigt op de werkbank, waar het met de hand wordt afgewerkt. Een kroon of brug ontwerpen we eerst op het scherm; kleur, glans en detail komen er daarna met de hand bij.",
+        "U kiest per opdracht tussen twee lijnen. De RegularLine biedt betaalbare tandtechnieken met zeer goede materialen. Met de CustomFitLine gaan we een stap verder, met de beste producten en persoonlijk maatwerk.",
+        "U vindt het labo aan de Mosten 13c in Lokeren, in het Waasland. Naast het tandtechnisch werk levert het labo eigen afdrukmateriaal en de mondverzorging van blue®m: beide staan bij onze [producten](products).",
       ],
       link: "Maak kennis met het labo",
     },
     process: {
-      title: "Zo werken we samen.",
-      lead: "Een opdracht bij ons labo verloopt in enkele duidelijke stappen. Wat van uw praktijk afhangt, spreken we vooraf met u af.",
-      steps: [
-        {
-          title: "U neemt contact op",
-          text: "Bel of mail ons. Wij werken op afspraak en bespreken eerst wat u nodig heeft.",
-        },
-        {
-          title: "U bezorgt een scan of afdruk",
-          text: "Samen met de opdracht: het soort werkstuk, de kleur en de gewenste lijn.",
-        },
-        {
-          title: "Wij ontwerpen, maken en werken af",
-          text: "Digitaal waar het kan, met de hand waar het telt. Daarna gaat het werkstuk naar uw praktijk.",
-        },
-      ],
+      title: "Van scan of afdruk tot afgewerkt werkstuk",
+      lead: "Een opdracht verloopt bij ons in vijf stappen, van de kennismaking tot het werkstuk dat terug naar uw praktijk gaat; wat van uw praktijk afhangt, spreken we vooraf met u af.",
+      // The steps are on /werkwijze; the home page only links to them.
+      steps: [],
       link: "Bekijk onze werkwijze",
     },
   },
   reviews: {
-    title: "Ervaringen.",
+    title: "Ervaringen",
     items: [
-      {
-        name: "Mario",
-        quote: "Wie weet wat een carrière mij nu nog te wachten staat!",
-      },
       {
         name: "Julienne",
         quote:
           "Normaal werd het een brug of implantaten, maar dankzij Global Smile kon het op de non-invasieve manier",
+      },
+      {
+        name: "Mario",
+        quote: "Wie weet wat een carrière mij nu nog te wachten staat!",
       },
       {
         name: "Diana",

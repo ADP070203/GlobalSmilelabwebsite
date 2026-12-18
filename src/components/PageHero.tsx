@@ -3,8 +3,9 @@ import type { PageHeroCopy } from "@/content/types";
 import { pagePath, type Locale, type PageKey } from "@/lib/site";
 
 /**
- * Top of every inner page: breadcrumb, the page's single h1 and its lead, on
- * the light blue band under the white header.
+ * Top of every inner page: breadcrumb, the page's single h1 and its lead.
+ * No tinted band: the title stands on the page colour, the lead beside it on
+ * wide screens, and a hairline closes the block (`.page-head` in pages.css).
  */
 export function PageHero({
   locale,
@@ -24,7 +25,7 @@ export function PageHero({
   const t = getDictionary(locale);
   return (
     <header
-      className={`page-hero on-light${compact ? " page-hero-compact" : ""}`}
+      className={`page-hero page-head on-light${compact ? " page-hero-compact" : ""}`}
       data-section="page-hero"
     >
       <div className="wrap">
@@ -36,9 +37,13 @@ export function PageHero({
             <li aria-current="page">{t.pages[page].nav}</li>
           </ol>
         </nav>
-        <h1 className={compact ? "t-h2" : "t-h1"}>{copy.title}</h1>
-        <p className={`${compact ? "t-body" : "t-lead"} c-slate`}>{copy.lead}</p>
-        {note && <p className="page-hero-note t-small c-slate">{note}</p>}
+        <div className="page-head-main">
+          <h1 className={compact ? "t-h2" : "t-h1"}>{copy.title}</h1>
+          <div className="page-head-aside">
+            <p className={`${compact ? "t-body" : "t-lead"} c-slate`}>{copy.lead}</p>
+            {note && <p className="page-hero-note t-small c-slate">{note}</p>}
+          </div>
+        </div>
       </div>
     </header>
   );

@@ -4,12 +4,12 @@ import type { Dictionary } from "../types";
 export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> = {
   productsPage: {
     hero: {
-      title: "Dental Putty, Light Body en blue®m.",
-      lead: "Eigen afdrukmateriaal voor de tandartspraktijk en de mondverzorging van blue®m. Bestellen doet u eenvoudig per e-mail bij Global Smile in Lokeren.",
+      title: "Dental Putty, Light Body en blue®m",
+      lead: "Global Smile verkoopt eigen afdrukmateriaal voor de tandartspraktijk en de mondverzorging van blue®m. U bestelt per e-mail bij het labo in Lokeren.",
     },
     rows: [
       {
-        title: "De tweefasen afdruktechniek, kort",
+        title: "De tweefasen afdruktechniek",
         text: [
           "Bij een tweefasenafdruk werken twee materialen samen. De stevige putty vult de afdruklepel en geeft de afdruk zijn vorm. Het dunvloeibare light body vloeit daarna rond de preparatie en in de fijnste details.",
           "Dental Putty en Light Body van Global Smile zijn op elkaar afgestemd en bedoeld voor afdrukken voor [kroon- en brugwerk](crowns), [protheses](prostheses) en [splints en sportbitjes](guards).",
@@ -19,13 +19,13 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
         title: "Bestellen en verzending",
         text: [
           "Bestellen kan via [info@globalsmile.be](mail). Vermeld het product, het aantal en uw leveradres. De verzending kost €11,94 en is gratis vanaf €150.",
-          "Wilt u blue®m bestellen of heeft u een vraag over een product? Mail ons, of geef uw bestelling door bij uw afspraak. Alle [contactgegevens](contact) staan op één pagina.",
+          "Ook blue®m bestelt u per e-mail, of u geeft uw bestelling door bij uw afspraak. Voor een vraag over een product vindt u alle [contactgegevens](contact) op één pagina.",
         ],
       },
     ],
   },
   products: {
-    title: "Onze eigen producten.",
+    title: "Onze eigen producten",
     applicationsTitle: "Toepassingen",
     advantagesTitle: "Voordelen",
     items: [
@@ -33,8 +33,8 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
         key: "putty",
         name: "Dental Putty",
         text: [
-          "Onze Putty is een hoogwaardig afdruk­materiaal dat speciaal ontwikkeld is voor tandartsen die streven naar nauwkeurige resultaten bij uiteenlopende behandelingen.",
-          "Dankzij de optimale consistentie is dit materiaal eenvoudig te hanteren en ideaal in combinatie met Light Body voor een tweefasen afdruk­techniek.",
+          "Onze Putty is een afdruk­materiaal voor tandartsen, bedoeld voor nauwkeurige afdrukken bij uiteenlopende behandelingen.",
+          "Door zijn consistentie is het materiaal eenvoudig te hanteren. U combineert het met Light Body voor een tweefasen afdruk­techniek.",
         ],
         applications: [
           "Kroon- en brugwerk",
@@ -57,7 +57,7 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
         key: "lightbody",
         name: "Light Body",
         text: [
-          "De Light Body is een soepel vloeiend afdruk­materiaal dat perfect aansluit bij onze Putty. Door de uitstekende vloei-eigenschappen worden zelfs de kleinste details haarscherp vastgelegd, wat zorgt voor een uitzonderlijke pasvorm bij afdrukken.",
+          "Light Body is een soepel vloeiend afdruk­materiaal dat is afgestemd op onze Putty. Het vloeit rond de preparatie en legt ook de kleinste details vast, wat de pasvorm van het werkstuk ten goede komt.",
         ],
         applications: [
           "Kroon- en brugwerk",
@@ -80,9 +80,9 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
     shipping: "Verzending: €11,94. Gratis vanaf €150.",
   },
   bluem: {
-    title: "blue®m bij Global Smile.",
+    title: "blue®m bij Global Smile",
     intro:
-      "Naast het tandtechnische werk helpen wij u ook bij een juiste mond­verzorging. De producten van blue®m zijn bedoeld voor wie te maken heeft met:",
+      "Naast het tandtechnische werk verdeelt Global Smile de mond­verzorging van blue®m. De producten zijn bedoeld voor wie te maken heeft met:",
     problems: [
       "Bloedend tandvlees",
       "Terugtrekkend tandvlees",
@@ -93,7 +93,7 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
     ],
     orderTitle: "Zo bestelt u",
     orderIntro:
-      "Wilt u de producten van blue®m bestellen? U kunt uw bestelling op verschillende manieren doorgeven.",
+      "U kunt uw bestelling van blue®m op drie manieren doorgeven.",
     orderWays: [
       {
         title: "Via e-mail",
@@ -109,7 +109,7 @@ export const products: Pick<Dictionary, "productsPage" | "products" | "bluem"> =
       },
     ],
     orderClosing:
-      "Heeft u vragen over de producten? Ons team helpt u graag verder!",
+      "Voor vragen over de producten kunt u ons bellen of mailen.",
     orderCta: "Bestel via e-mail",
     orderSubject: "Bestelling blue®m",
     listTitle: "Prijslijst",

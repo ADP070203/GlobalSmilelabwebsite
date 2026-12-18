@@ -45,7 +45,7 @@ export const common: Pick<
     prostheses: {
       title: "Removable dentures made in Lokeren | Global Smile",
       description:
-        "Need a denture made in Lokeren? Global Smile makes full and partial removable dentures in its own dental laboratory.",
+        "Removable dentures made in Lokeren: Global Smile makes full and partial dentures in its own dental laboratory, to the dentist's order.",
       nav: "Removable dentures",
     },
     facings: {
@@ -57,7 +57,7 @@ export const common: Pick<
     guards: {
       title: "Custom mouthguards and occlusal splints | Global Smile",
       description:
-        "A custom mouthguard or an occlusal splint? The Global Smile lab in Lokeren makes sports mouthguards and splints to the dentist's order.",
+        "Custom mouthguard or occlusal splint: the Global Smile lab in Lokeren makes sports mouthguards and splints to the dentist's order.",
       nav: "Mouthguards and splints",
     },
     process: {
@@ -132,9 +132,9 @@ export const common: Pick<
   nav: { services: "Services", home: "Home" },
   cta: { label: "Contact us", short: "Contact" },
   hero: {
-    title: "Dental laboratory in Lokeren.",
+    title: "Dental laboratory in Lokeren",
     support: [
-      "Welcome to the new digital era, where high technology and pure craftsmanship come together.",
+      "Crown and bridge work, dentures, veneers and splints for dental practices, designed digitally and finished by hand.",
       "Global Smile, for more than 20 years.",
     ],
     scroll: "Scroll",
@@ -147,7 +147,7 @@ export const common: Pick<
       "Every crown starts with a digital scan or an impression from the dentist.",
       "On screen we design the crown, down to a fraction of a millimetre.",
       "The shape is milled from a block of ceramic.",
-      "Then we finish the crown by hand: colour, gloss and detail.",
+      "Then we finish the crown by hand, until colour and gloss are right.",
       "Finally we fit the crown on the model, ready for the practice.",
     ],
     imageAlt: [
@@ -159,7 +159,7 @@ export const common: Pick<
     ],
   },
   strip: {
-    title: "Questions? Feel free to ask.",
+    title: "Ask the lab a question",
     text: "Call or email us with a question, a case or to make an appointment. We work by appointment only, Monday to Friday from 9 am to 6 pm.",
   },
   related: { title: "Also in our lab" },
@@ -168,5 +168,5 @@ export const common: Pick<
     rights: "© 2026 Global Smile",
     vatLabel: "VAT",
   },
-  notFound: { title: "This page does not exist.", home: "Home page" },
+  notFound: { title: "This page does not exist", home: "Go to home page" },
 };

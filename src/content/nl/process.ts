@@ -7,8 +7,8 @@ import type { Dictionary } from "../types";
 export const process: Pick<Dictionary, "process"> = {
   process: {
     hero: {
-      title: "Samenwerken met ons tand\u00ADtechnisch labo.",
-      lead: "Samenwerken met een tandtechnisch labo moet vooral eenvoudig zijn. Zo verloopt een opdracht bij Global Smile in Lokeren, van het eerste contact tot het afgewerkte werkstuk.",
+      title: "Samenwerken met ons tand\u00ADtechnisch labo",
+      lead: "Zo verloopt een opdracht bij Global Smile in Lokeren, van het eerste contact tot het afgewerkte werkstuk. Wij werken op afspraak, van maandag tot vrijdag van 9 tot 18 uur, en zijn bereikbaar per telefoon en e-mail.",
     },
     rows: [],
     steps: {
@@ -16,7 +16,7 @@ export const process: Pick<Dictionary, "process"> = {
       items: [
         {
           title: "Kennismaking",
-          text: "U [belt of mailt](contact) ons. Wij werken op afspraak en bespreken eerst wat uw praktijk nodig heeft en hoe we het praktisch regelen.",
+          text: "U [belt of mailt](contact) ons. We bespreken eerst wat uw praktijk nodig heeft en hoe we het praktisch regelen.",
         },
         {
           title: "Opdracht met scan of afdruk",
@@ -45,7 +45,7 @@ export const process: Pick<Dictionary, "process"> = {
         ],
       },
       {
-        title: "Twee lijnen, één labo",
+        title: "RegularLine en CustomFitLine",
         text: [
           "Met onze RegularLine bieden we betaalbare tandtechnieken aan met zeer goede materialen, zoals [kroon- en brugwerk](crowns) en [uitneembare protheses](prostheses). Met de CustomFitLine gaan we een stap verder, met de beste producten en persoonlijk maatwerk. U kiest per opdracht.",
         ],

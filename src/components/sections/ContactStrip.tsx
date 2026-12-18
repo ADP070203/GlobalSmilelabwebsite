@@ -1,3 +1,4 @@
+import { Icon } from "@/components/ui/Icons";
 import { ContactLink } from "@/components/ui/ContactLink";
 import { getDictionary } from "@/content";
 import { SITE, pagePath, plain, type Locale } from "@/lib/site";
@@ -30,6 +31,7 @@ export function ContactStrip({ locale }: { locale: Locale }) {
             className="contact-phone"
             aria-label={`${t.a11y.call} ${plain(SITE.phoneDisplay)}`}
           >
+            <Icon name="phone" size={22} />
             {SITE.phoneDisplay}
           </a>
         </div>

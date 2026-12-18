@@ -5,8 +5,8 @@ export const crowns: Pick<Dictionary, "crowns"> = {
   crowns: {
     serviceType: "Crown and bridge work",
     hero: {
-      title: "Crown and bridge work from our lab in Lokeren.",
-      lead: "Global Smile is a dental lab for crown and bridge work: designed digitally, finished by hand and made to the dentist's order. For each piece you choose between our RegularLine and CustomFitLine.",
+      title: "Crown and bridge work from our lab in Lokeren",
+      lead: "Global Smile makes crown and bridge work to the dentist's order. Every crown or bridge is designed digitally and finished by hand, in the RegularLine or the CustomFitLine.",
     },
     imageAlt:
       "Screenshot from the design software: a bridge, in yellow, designed on a digital model of the jaw.",
@@ -38,7 +38,7 @@ export const crowns: Pick<Dictionary, "crowns"> = {
         },
         {
           title: "Finishing",
-          text: "Then we finish the crown by hand: colour, gloss and detail, so that it matches the teeth beside it.",
+          text: "Then we finish the crown by hand, so that colour and gloss match the teeth beside it.",
         },
         {
           title: "Fitting",
@@ -60,7 +60,7 @@ export const crowns: Pick<Dictionary, "crowns"> = {
         title: "Why fit matters",
         text: [
           "A crown that fits well closes neatly on the preparation margin, touches the neighbouring teeth in the right place and sits correctly in the bite. That saves adjusting at the chair and a second appointment for the patient.",
-          "That fit starts with the information the lab receives. A sharp impression or scan with a clearly visible preparation margin is half the work. For the conventional impression Global Smile has its own material: [Dental Putty and Light Body](products), intended for the two-phase impression technique.",
+          "That fit starts with the information the lab receives. A sharp impression or scan with a clearly visible preparation margin lets the technician design the margin of the crown accurately. For the conventional impression Global Smile has its own material: [Dental Putty and Light Body](products), intended for the two-phase impression technique.",
         ],
       },
       {

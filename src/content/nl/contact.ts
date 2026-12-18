@@ -7,13 +7,13 @@ export const contact: Pick<Dictionary, "contact" | "contactPage"> = {
       {
         title: "Voor tandartsen",
         text: [
-          "Wilt u een opdracht bespreken of met ons labo kennismaken? Bel of mail ons. Hoe een samenwerking verloopt, leest u bij onze [werkwijze](process). Een overzicht van wat we maken, vindt u op de pagina over [het labo](lab).",
+          "Bel of mail ons om een opdracht te bespreken of met het labo kennis te maken. Hoe een samenwerking verloopt, leest u bij onze [werkwijze](process). Een overzicht van wat we maken, vindt u op de pagina over [het labo](lab).",
         ],
       },
       {
         title: "Voor patiënten",
         text: [
-          "Heeft u een vraag over een [tandprothese](prostheses), over [facings](facings) of over de mondverzorging van blue®m? Neem gerust contact op. Wij werken uitsluitend op afspraak.",
+          "Met een vraag over een [tandprothese](prostheses), over [facings](facings) of over de mondverzorging van blue®m kunt u bij ons terecht. Het tandtechnische werk zelf loopt via uw tandarts.",
         ],
       },
       {
@@ -25,9 +25,9 @@ export const contact: Pick<Dictionary, "contact" | "contactPage"> = {
     ],
   },
   contact: {
-    title: "Vragen? Stel ze gerust.",
+    title: "Contacteer Global Smile in Lokeren",
     support:
-      "Heeft u interesse in één van onze methodes, producten of wilt u graag een afspraak maken?",
+      "Bel of mail voor een opdracht, een vraag over onze producten of een afspraak.",
     address: "Adres",
     maps: "Open in kaarten",
     facebook: "Global Smile op Facebook",

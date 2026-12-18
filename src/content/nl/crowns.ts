@@ -5,8 +5,8 @@ export const crowns: Pick<Dictionary, "crowns"> = {
   crowns: {
     serviceType: "Kroon- en brugwerk",
     hero: {
-      title: "Kroon- en brugwerk uit ons labo in Lokeren.",
-      lead: "Global Smile is een labo voor kroon- en brugwerk: digitaal ontworpen, met de hand afgewerkt en gemaakt in opdracht van de tandarts. Per werkstuk kiest u tussen onze RegularLine en CustomFitLine.",
+      title: "Kroon- en brugwerk uit ons labo in Lokeren",
+      lead: "Global Smile maakt kroon- en brugwerk in opdracht van de tandarts. Elke kroon of brug wordt digitaal ontworpen en met de hand afgewerkt, in de RegularLine of de CustomFitLine.",
     },
     imageAlt:
       "Schermbeeld uit de ontwerpsoftware: een brug, in het geel, ontworpen op een digitaal model van de kaak.",
@@ -38,7 +38,7 @@ export const crowns: Pick<Dictionary, "crowns"> = {
         },
         {
           title: "Afwerking",
-          text: "Daarna werken we de kroon met de hand af: kleur, glans en detail, zodat ze aansluit bij de tanden ernaast.",
+          text: "Daarna werken we de kroon met de hand af, zodat kleur en glans aansluiten bij de tanden ernaast.",
         },
         {
           title: "Passen",
@@ -60,7 +60,7 @@ export const crowns: Pick<Dictionary, "crowns"> = {
         title: "Waarom pasvorm telt",
         text: [
           "Een kroon die goed past, sluit netjes aan op de preparatierand, raakt de buurtanden op de juiste plaats en staat goed in de beet. Dat scheelt inslijpen aan de stoel en een tweede afspraak voor de patiënt.",
-          "Die pasvorm begint bij de informatie die het labo krijgt. Een scherpe afdruk of scan met een duidelijk zichtbare preparatierand is de helft van het werk. Voor de klassieke afdruk heeft Global Smile eigen afdrukmateriaal: [Dental Putty en Light Body](products), bedoeld voor de tweefasen afdruktechniek.",
+          "Die pasvorm begint bij de informatie die het labo krijgt. Op een scherpe afdruk of scan met een duidelijk zichtbare preparatierand kan de technicus de rand van de kroon nauwkeurig ontwerpen. Voor de klassieke afdruk heeft Global Smile eigen afdrukmateriaal: [Dental Putty en Light Body](products), bedoeld voor de tweefasen afdruktechniek.",
         ],
       },
       {

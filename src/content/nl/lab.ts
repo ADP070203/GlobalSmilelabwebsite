@@ -4,24 +4,24 @@ import type { Dictionary } from "../types";
 export const lab: Pick<Dictionary, "lab" | "labPage"> = {
   labPage: {
     hero: {
-      title: "Global Smile, dentaal labo in Lokeren, Oost-Vlaanderen.",
-      lead: "Global Smile is een dentaal labo in Oost-Vlaanderen met al meer dan 20 jaar ervaring op dentaal\u00ADtechnisch gebied. In ons labo staan innovatie, kwaliteit, flexibiliteit en esthetiek centraal.",
+      title: "Global Smile, dentaal labo in Lokeren, Oost-Vlaanderen",
+      lead: "Global Smile is een dentaal labo in Oost-Vlaanderen met al meer dan 20 jaar ervaring op dentaal\u00ADtechnisch gebied. Wij werken in opdracht van tandartspraktijken en maken elk werkstuk in ons eigen labo in Lokeren.",
     },
     rows: [
       {
-        title: "Digitaal waar het kan, met de hand waar het telt",
+        title: "Digitaal ontwerp, afwerking met de hand",
         text: [
-          "Tandtechniek is de voorbije jaren sterk veranderd. Scans, ontwerpsoftware en freesmachines maken het mogelijk om een werkstuk tot op een fractie van een millimeter voor te bereiden. Wij werken daar elke dag mee.",
-          "Toch blijft een kroon, een prothese of een facing een stuk dat in één mond moet passen, naast de eigen tanden van één persoon. Daarom wordt elk werkstuk bij ons met de hand afgewerkt: vorm, kleur, glans en detail. High-technology en pure ambacht, zoals wij het graag zeggen.",
+          "Een werkstuk begint bij ons met een digitale scan of een afdruk van de tandarts. Op het scherm ontwerpen we de vorm tot op een fractie van een millimeter, en een kroon wordt daarna uit een blok keramiek gefreesd.",
+          "Een kroon, een prothese of een facing moet in één mond passen, naast de eigen tanden van één persoon. Daarom werken we elk werkstuk met de hand af en passen we het op het model voor het naar de praktijk gaat. Het labo omschrijft die combinatie zelf als ‘high-technology en pure ambacht’.",
         ],
         after: [
-          "Wilt u weten met welke toestellen en materialen wij voor uw indicatie werken? [Vraag het ons](contact), we lichten het graag toe.",
+          "Met welke toestellen en materialen wij voor uw indicatie werken, lichten we graag toe: [vraag het ons](contact).",
         ],
       },
       {
         title: "Wat we maken",
         text: [
-          "Het labo werkt in opdracht van tandartspraktijken. U kunt bij ons terecht voor vier soorten werk.",
+          "U kunt bij ons terecht voor vier soorten werk. Elk heeft een eigen pagina met uitleg voor de tandarts.",
         ],
         list: [
           "[Kroon- en brugwerk](crowns), van een enkele kroon tot een brug",
@@ -36,12 +36,12 @@ export const lab: Pick<Dictionary, "lab" | "labPage"> = {
       {
         title: "Een dentaal labo in Oost-Vlaanderen, op afspraak",
         text: [
-          "U vindt ons in Lokeren, in het Waasland, tussen Gent en Antwerpen. Het adres is Mosten 13c, 9160 Lokeren. Wij werken uitsluitend op afspraak, van maandag tot vrijdag van 9 tot 18 uur.",
-          "Werkt uw praktijk nog niet met ons samen? Bel of mail voor een kennismaking. Dan bespreken we ook hoe uw afdrukken, scans en werkstukken het vlotst tussen uw praktijk en ons labo reizen.",
+          "U vindt ons in Lokeren, in het Waasland. Het adres is Mosten 13c, 9160 Lokeren. Wij werken uitsluitend op afspraak, van maandag tot vrijdag van 9 tot 18 uur.",
+          "Werkt uw praktijk nog niet met ons samen, bel of mail dan voor een kennismaking. We bespreken dan ook hoe afdrukken, scans en werkstukken tussen uw praktijk en ons labo reizen.",
         ],
       },
       {
-        title: "Meer dan tandtechniek",
+        title: "Producten en vacatures",
         text: [
           "Naast het tandtechnische werk heeft Global Smile eigen afdrukmateriaal, Dental Putty en Light Body, en verdelen we de mondverzorging van blue®m. Alles staat met prijs bij onze [producten](products).",
           "Global Smile zoekt ook een tandarts en een mondhygiëniste voor ambulante tandzorg in woonzorgcentra. De twee [vacatures](jobs) staan op een eigen pagina.",
@@ -50,9 +50,9 @@ export const lab: Pick<Dictionary, "lab" | "labPage"> = {
     ],
   },
   lab: {
-    title: "Maak kennis met het Global Smile Labo.",
+    title: "RegularLine, CustomFitLine en non-invasief",
     intro:
-      "Waar high-technology en pure ambacht elkaar verenigen. Het labo werkt met twee lijnen en maakt daarnaast non-invasieve facings.",
+      "U kiest per opdracht tussen twee lijnen, de RegularLine en de CustomFitLine. Daarnaast maakt het labo non-invasieve facings.",
     imageAlt:
       "Het labo van Global Smile: een werkblad met schermen en toestellen, met blauwe kasten langs de wand.",
     cards: [

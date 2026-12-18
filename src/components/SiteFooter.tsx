@@ -1,3 +1,4 @@
+import { Icon } from "@/components/ui/Icons";
 import { getDictionary } from "@/content";
 import { LOGO } from "@/lib/assets";
 import {
@@ -51,17 +52,20 @@ export function SiteFooter({
         </div>
 
         <div className="footer-details">
-          <span className="nowrap">
+          <span className="nowrap icon-line">
+            <Icon name="pin" size={18} />
             {SITE.street}, {SITE.postalCode}&nbsp;{SITE.city}
           </span>
           <a
             href={SITE.phoneHref}
-            className="tnum nowrap"
+            className="tnum nowrap icon-line"
             aria-label={`${t.a11y.call} ${plain(SITE.phoneDisplay)}`}
           >
+            <Icon name="phone" size={18} />
             {SITE.phoneDisplay}
           </a>
-          <a href={`mailto:${SITE.email}`} className="nowrap">
+          <a href={`mailto:${SITE.email}`} className="nowrap icon-line">
+            <Icon name="mail" size={18} />
             {SITE.email}
           </a>
           <span>

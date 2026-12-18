@@ -1,3 +1,4 @@
+import { Icon, IconTile } from "@/components/ui/Icons";
 import { ContactLink } from "@/components/ui/ContactLink";
 import { OpeningHours } from "@/components/ui/OpeningHours";
 import { getDictionary } from "@/content";
@@ -37,6 +38,7 @@ export function Contact({ locale }: { locale: Locale }) {
               className="contact-phone"
               aria-label={`${t.a11y.call} ${plain(SITE.phoneDisplay)}`}
             >
+              <Icon name="phone" size={22} />
               {SITE.phoneDisplay}
             </a>
           </div>
@@ -45,7 +47,10 @@ export function Contact({ locale }: { locale: Locale }) {
         <div className="contact-details">
           <div>
             <div className="contact-block">
-              <h2 className="t-h3">{t.contact.address}</h2>
+              <h2 className="t-h3 icon-heading">
+                <IconTile name="pin" />
+                {t.contact.address}
+              </h2>
               <address className="t-body">
                 <span className="nowrap">{SITE.street}</span>
                 <br />
@@ -58,7 +63,8 @@ export function Contact({ locale }: { locale: Locale }) {
               </a>
             </div>
             <div className="contact-block contact-links">
-              <a href={mailto()} className="text-link t-body">
+              <a href={mailto()} className="text-link t-body icon-line">
+                <Icon name="mail" size={20} />
                 {SITE.email}
               </a>
               <a href={SITE.facebookUrl} className="text-link t-body" rel="noopener">
@@ -68,7 +74,10 @@ export function Contact({ locale }: { locale: Locale }) {
             </div>
           </div>
           <div className="contact-hours">
-            <h2 className="t-h3">{t.contact.hours}</h2>
+            <h2 className="t-h3 icon-heading">
+              <IconTile name="clock" />
+              {t.contact.hours}
+            </h2>
             <p className="t-body c-haze contact-appointment">{t.contact.appointment}</p>
             <OpeningHours
               rows={rows}

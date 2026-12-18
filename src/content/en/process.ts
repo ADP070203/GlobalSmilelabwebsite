@@ -4,8 +4,8 @@ import type { Dictionary } from "../types";
 export const process: Pick<Dictionary, "process"> = {
   process: {
     hero: {
-      title: "Working with our dental laboratory.",
-      lead: "Working with a dental laboratory should above all be simple. This is how a case runs at Global Smile in Lokeren, from first contact to finished work.",
+      title: "Working with our dental laboratory",
+      lead: "This is how a case runs at Global Smile in Lokeren, from first contact to finished work. We work by appointment, Monday to Friday from 9 am to 6 pm, and can be reached by phone and email.",
     },
     rows: [],
     steps: {
@@ -13,7 +13,7 @@ export const process: Pick<Dictionary, "process"> = {
       items: [
         {
           title: "Introduction",
-          text: "You [call or email](contact) us. We work by appointment and first discuss what your practice needs and how we arrange things in practical terms.",
+          text: "You [call or email](contact) us. We first discuss what your practice needs and how we arrange things in practical terms.",
         },
         {
           title: "Order with scan or impression",
@@ -42,7 +42,7 @@ export const process: Pick<Dictionary, "process"> = {
         ],
       },
       {
-        title: "Two lines, one lab",
+        title: "RegularLine and CustomFitLine",
         text: [
           "With our RegularLine we offer affordable dental techniques with very good materials, such as [crown and bridge work](crowns) and [removable dentures](prostheses). With the CustomFitLine we go a step further, with the best products and personal custom work. You choose for each case.",
         ],

@@ -33,12 +33,26 @@ export function HomeServices({ locale }: { locale: Locale }) {
           darkFacings
           className="cards-4 section-body"
         />
+        {/* Required credit for the denture photograph (CC BY-SA 4.0). */}
+        <p className="cards-credit t-small c-slate">
+          {locale === "nl" ? "Foto prothese" : "Denture photo"}:{" "}
+          <a href="https://commons.wikimedia.org/wiki/File:%EC%9D%98%EC%B9%98.jpg">
+            DTJeon, Wikimedia Commons
+          </a>
+          ,{" "}
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+            CC BY-SA 4.0
+          </a>
+          .
+        </p>
       </div>
     </section>
   );
 }
 
-/** Home: the lab in two paragraphs beside its photograph. */
+/** Home: the lab in short. A split with no card around it: the text sits in
+ *  the page column and the photograph of the lab runs off the right edge of
+ *  the screen (on phones it runs edge to edge above the text). */
 export function HomeAbout({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
   const photo = ASSETS.labInterior;
@@ -48,8 +62,8 @@ export function HomeAbout({ locale }: { locale: Locale }) {
       data-section="about"
       aria-labelledby="about-title"
     >
-      <div className="wrap lab-head">
-        <div className="section-head">
+      <div className="home-about-grid">
+        <div className="section-head home-about-text">
           <h2 id="about-title" className="t-h2">
             {t.home.about.title}
           </h2>
@@ -59,13 +73,13 @@ export function HomeAbout({ locale }: { locale: Locale }) {
             </p>
           ))}
           <p>
-            <a href={pagePath("lab", locale)} className="btn btn-dark btn-block">
+            <a href={pagePath("lab", locale)} className="text-link">
               {t.home.about.link}
             </a>
           </p>
         </div>
         {photo.ready && (
-          <figure className="photo-frame lab-photo">
+          <figure className="photo-frame home-about-photo">
             <img
               src={photo.src}
               width={photo.width}
@@ -81,41 +95,35 @@ export function HomeAbout({ locale }: { locale: Locale }) {
   );
 }
 
-/** Home: how a case runs, in three short steps, with a link to the page. */
+/** Home: the way of working as one large statement, one sentence and a link
+ *  to the page with the steps. The scroll story above already shows how a
+ *  crown is made, so nothing is listed here again. */
 export function HomeProcess({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
   const p = t.home.process;
   return (
     <section
       id={t.ids.process}
-      className="section bg-mist on-light"
+      className="section bg-mist on-light home-statement"
       data-section="process"
       aria-labelledby="process-title"
     >
-      <div className="wrap">
-        <div className="section-head" data-reveal>
-          <h2 id="process-title" className="t-h1" data-reveal-title>
-            {p.title}
-          </h2>
+      <div className="wrap" data-reveal>
+        <h2
+          id="process-title"
+          className="t-h1 home-statement-title"
+          data-reveal-title
+        >
+          {p.title}
+        </h2>
+        <div className="home-statement-foot">
           <p className="t-lead c-slate" data-reveal-follow>
             <Rich text={p.lead} locale={locale} />
           </p>
-        </div>
-        <ol className="steps section-body">
-          {p.steps.map((step) => (
-            <li key={step.title} className="panel step">
-              <h3 className="t-h3">{step.title}</h3>
-              <p className="t-body c-slate">
-                <Rich text={step.text} locale={locale} />
-              </p>
-            </li>
-          ))}
-        </ol>
-        <p className="steps-after">
           <a href={pagePath("process", locale)} className="btn btn-dark btn-block">
             {p.link}
           </a>
-        </p>
+        </div>
       </div>
     </section>
   );

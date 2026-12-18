@@ -1,0 +1,87 @@
+/* Loaded after globals.css and outside any @layer, so these rules win over
+   the layered rules there. Tokens (var(--color-*), var(--text-*), ...) come
+   from the @theme block in src/app/globals.css. */
+
+/* ------------------------------------------------------------------------
+   Home, the lab in short: text in the page column, the photograph of the lab
+   running off the right edge of the screen. Phones and tablets: the photo
+   edge to edge first, the text under it.
+   ------------------------------------------------------------------------ */
+.home-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 2.5rem;
+}
+.home-about-text {
+  padding-left: var(--margin-left);
+  padding-right: var(--margin-right);
+}
+.home-about-text .t-h2 {
+  max-width: 16em;
+}
+.home-about-photo {
+  order: -1;
+  aspect-ratio: 3 / 2;
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+}
+@media (min-width: 48rem) {
+  .home-about-grid {
+    row-gap: 3.5rem;
+  }
+  .home-about-photo {
+    aspect-ratio: 16 / 9;
+  }
+}
+@media (min-width: 64rem) {
+  .home-about-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: clamp(3rem, 6vw, 6rem);
+    align-items: center;
+    /* Same left edge as .wrap; no right padding, so the photo bleeds. */
+    padding-left: max(
+      var(--margin-left),
+      calc((100% - var(--container-content)) / 2)
+    );
+  }
+  .home-about-text {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .home-about-photo {
+    order: 0;
+    aspect-ratio: 5 / 4;
+    border-left: 1px solid var(--color-line-light);
+    border-radius: var(--radius-card) 0 0 var(--radius-card);
+  }
+}
+
+/* ------------------------------------------------------------------------
+   Home, way of working: one large statement, one sentence, one link.
+   No cards, no numbers.
+   ------------------------------------------------------------------------ */
+.home-statement {
+  padding-block: calc(var(--section-y) * 1.25);
+}
+.home-statement-title {
+  max-width: 17em;
+  overflow-wrap: break-word;
+}
+.home-statement-foot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+@media (min-width: 48rem) {
+  .home-statement-foot {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 3rem;
+    align-items: end;
+    margin-top: 3.5rem;
+  }
+  .home-statement-foot .btn {
+    width: auto;
+  }
+}

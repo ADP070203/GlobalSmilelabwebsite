@@ -1,0 +1,179 @@
+/* Loaded after globals.css and outside any @layer, so these rules win over
+   the layered rules there. Tokens (var(--color-*), var(--text-*), ...) come
+   from the @theme block in src/app/globals.css. */
+
+/* --------------------------------------------------------------------------
+   Testimonials: one quote at a time, centred and large, no boxes. The four
+   names underneath are tabs that switch between them (QuoteSwitcher.tsx).
+   -------------------------------------------------------------------------- */
+[data-section="reviews"] .wrap {
+  text-align: center;
+}
+[data-section="reviews"] .section-head {
+  max-width: none;
+  margin-inline: auto;
+}
+[data-section="reviews"] .section-head h2 {
+  max-width: none;
+  margin-inline: auto;
+}
+.quotes {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.5rem;
+}
+/* The names come first, so choosing one never moves them; only the chosen
+   quote takes up room. */
+.quote-tabs {
+  order: -1;
+}
+.quotes-stage {
+  max-width: 46rem;
+  margin: 2.5rem auto 0;
+}
+.quote {
+  display: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.quote[data-active] {
+  display: block;
+  animation: quote-in 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes quote-in {
+  from {
+    opacity: 0;
+  }
+}
+.quote blockquote {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: var(--text-body--line-height);
+  letter-spacing: var(--text-body--letter-spacing);
+  color: var(--color-deep);
+  text-wrap: balance;
+}
+.quote blockquote p {
+  max-width: none;
+  margin: 0;
+}
+.quote blockquote p::before {
+  content: "\201C";
+}
+.quote blockquote p::after {
+  content: "\201D";
+}
+.quote-name {
+  display: none;
+  margin-top: 1rem;
+}
+/* The names: plain text, the chosen one underlined in the brand blue. */
+.quote-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 2.5rem;
+}
+.quote-tab {
+  padding: 0.75rem 0.25rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  font: inherit;
+  font-size: var(--text-body);
+  color: var(--color-slate);
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+.quote-tab:hover {
+  color: var(--color-deep);
+}
+.quote-tab[aria-selected="true"] {
+  border-bottom-color: var(--color-apricot-pressed);
+  font-weight: 500;
+  color: var(--color-deep);
+}
+.quotes-source {
+  max-width: none;
+  margin: 2.5rem auto 0;
+  text-align: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .quote[data-active] {
+    animation: none;
+  }
+  .quote-tab {
+    transition: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Vacancies: two open columns divided by a hairline, no cards, no pill.
+   -------------------------------------------------------------------------- */
+.jobs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.job {
+  --job-gap: 3rem;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.job + .job {
+  margin-top: var(--job-gap);
+  padding-top: var(--job-gap);
+  border-top: 1px solid var(--color-line-light);
+}
+.job-role {
+  display: block;
+  height: auto;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--color-slate);
+  font-weight: 500;
+  white-space: normal;
+}
+.job .job-role + .t-h3 {
+  margin-top: 0.5rem;
+}
+.jobs-shared {
+  margin-top: 3rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--color-line-light);
+}
+
+@media (min-width: 64rem) {
+  .jobs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .job {
+    padding-right: var(--job-gap);
+  }
+  .job + .job {
+    margin-top: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-left: var(--job-gap);
+    border-top: 0;
+    border-left: 1px solid var(--color-line-light);
+  }
+  /* Same gutter as the two columns above, so the shared text lines up. */
+  .jobs-shared {
+    column-gap: 6rem;
+  }
+}
