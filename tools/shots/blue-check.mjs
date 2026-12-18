@@ -1,0 +1,26 @@
+import { chromium } from "playwright";
+import { createRequire } from "node:module";
+const sharp = createRequire(import.meta.url)("sharp");
+const o = "/private/tmp/claude-501/s/427690223872/scratchpad";
+const b = await chromium.launch();
+const tiles = [];
+const d = await b.newPage({ viewport: { width: 1440, height: 900 } });
+const errs = []; d.on("console", m => m.type() === "error" && errs.push(m.text())); d.on("pageerror", e => errs.push(String(e)));
+const grab = async (p, w = 600) => tiles.push(await sharp(await p.screenshot()).resize({ width: w, height: 375, fit: "cover", position: "top" }).toBuffer());
+await d.goto("http://localhost:3300/kronen-en-bruggen", { waitUntil: "networkidle" });
+await d.getByRole("button", { name: "Diensten" }).click(); await d.waitForTimeout(400); await grab(d);
+await d.goto("http://localhost:3300/producten/bluem-mondwater", { waitUntil: "networkidle" }); await d.waitForTimeout(600); await grab(d);
+await d.goto("http://localhost:3300/werkwijze", { waitUntil: "networkidle" }); await d.evaluate(() => scrollTo(0, 700)); await d.waitForTimeout(900); await grab(d);
+await d.goto("http://localhost:3300/facings", { waitUntil: "networkidle" }); await d.evaluate(() => scrollTo(0, document.body.scrollHeight)); await d.waitForTimeout(900); await grab(d);
+await d.goto("http://localhost:3300/", { waitUntil: "networkidle" }); await d.evaluate(() => scrollTo(0, innerHeight * 5.6)); await d.waitForTimeout(1500); await grab(d);
+await d.goto("http://localhost:3300/labo", { waitUntil: "networkidle" }); await d.evaluate(() => scrollTo(0, 500)); await d.waitForTimeout(900); await grab(d);
+const m = await b.newPage({ viewport: { width: 390, height: 844 } });
+m.on("pageerror", e => errs.push(String(e)));
+await m.goto("http://localhost:3300/labo", { waitUntil: "networkidle" });
+const m1 = await sharp(await m.screenshot()).resize({ height: 750 }).toBuffer();
+await m.locator(".menu-button").click(); await m.waitForTimeout(500);
+const m2 = await sharp(await m.screenshot()).resize({ height: 750 }).toBuffer();
+await sharp({ create: { width: 1800 + 2 * 347, height: 750, channels: 3, background: "#777" } })
+  .composite([...tiles.map((t, i) => ({ input: t, left: (i % 3) * 600, top: Math.floor(i / 3) * 375 })), { input: m1, left: 1800, top: 0 }, { input: m2, left: 1800 + 347, top: 0 }]).jpeg({ quality: 80 }).toFile(`${o}/blue.jpg`);
+console.log("errors", errs.length, errs.slice(0, 3));
+await b.close();

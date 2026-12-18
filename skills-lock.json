@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "skills": {
+    "3d-web-experience": {
+      "source": "davila7/claude-code-templates",
+      "commit": "c4de112c9a0043261861dc55d92168eeb80b3127",
+      "sourceType": "github",
+      "skillPath": "cli-tool/components/skills/creative-design/3d-web-experience/SKILL.md",
+      "computedHash": "7e856b10c10611fd01afd48c848dcaee0ed611a7a44741d94673ff287c93201b"
+    },
+    "gsap-scrolltrigger": {
+      "source": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sourceType": "github",
+      "skillPath": "skills/gsap-scrolltrigger/SKILL.md",
+      "computedHash": "c29c5a0fb1506a7f577fe68282eafc6df14b8d2b8ecd24f1f05836f5a0957b67"
+    },
+    "premium-3d-website": {
+      "source": "sickn33/agentic-awesome-skills",
+      "commit": "166f581cfdc37d94cf56efe4454fb06a5759776c",
+      "sourceType": "github",
+      "skillPath": "skills/premium-3d-website/SKILL.md",
+      "computedHash": "c7c6da6114b5fcde5ec0c4c85a39340e9b4185a97993adc673e8a90ecaf6b88c"
+    }
+  }
+}
