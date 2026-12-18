@@ -38,12 +38,12 @@
   .home-about-grid {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     column-gap: clamp(3rem, 6vw, 6rem);
-    align-items: center;
-    /* Same left edge as .wrap; no right padding, so the photo bleeds. */
-    padding-left: max(
-      var(--margin-left),
-      calc((100% - var(--container-content)) / 2)
-    );
+    align-items: start;
+    width: 100%;
+    max-width: calc(var(--container-content) + 2 * var(--page-margin));
+    margin-inline: auto;
+    padding-left: var(--margin-left);
+    padding-right: var(--margin-right);
   }
   .home-about-text {
     padding-left: 0;
@@ -53,7 +53,7 @@
     order: 0;
     aspect-ratio: 5 / 4;
     border-left: 1px solid var(--color-line-light);
-    border-radius: var(--radius-card) 0 0 var(--radius-card);
+    border-radius: var(--radius-card);
   }
 }
 
