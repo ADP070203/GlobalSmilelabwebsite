@@ -143,8 +143,10 @@
   --breakpoint-xl: 80rem;
   --breakpoint-2xl: initial;
 
-  --container-content: 75rem;
-  --container-stage: 90rem;
+  /* Grow from 1200/1440 px at laptop widths to 1600/1800 px on wide desktops.
+     Keep a ceiling so paragraphs and stage artwork do not stretch indefinitely. */
+  --container-content: clamp(75rem, calc(40vw + 39rem), 100rem);
+  --container-stage: clamp(90rem, calc(40vw + 54rem), 112.5rem);
   --container-heading: 43.125rem;
   --container-measure: 36rem;
   --container-beat: 30rem;
@@ -198,7 +200,7 @@
   --r-cy: calc((var(--r-bottom) + var(--header-total)) / 2);
   --object-shift: 0; /* (object-x - 50%) as a fraction of the stage width */
   --label-gap: 28px;
-  /* Left edge of the content container inside the 1440 stage box. */
+  /* Left edge of the content container inside the responsive stage box. */
   --stage-left: max(var(--margin-left), calc((100% - var(--container-content)) / 2));
 }
 
